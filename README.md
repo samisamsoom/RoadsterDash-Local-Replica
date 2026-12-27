@@ -1,16 +1,18 @@
 # Tesla Roadster Dash Local Browser Version (Replica)
 a fanmade local replica copy of Roadster Dash (for modding and testing purposes)
 
-do NOT mistake me for the creator of Roadster Dash, i am not stealing their work , i simply am allowing you to play the game locally
+Source code:
+it's just HTML, JS And Bats , you just right-click and edit with notepad
 
-you can't sign in with your google account (safety purposes) , you can't use or spend any of your in-real-life money in it either , so you'll have to either grind for it or just give yourself 999,999,999 coins
+Before starting:
 
-i will not provide any help towards you cheating to get on the leaderboards, ONLY LOCALLY!
+- do NOT mistake me for the creator of Roadster Dash, i am not stealing their work , i simply am allowing you to play the game locally
 
-# Source code: it's just HTML, JS And Bats , you just right-click and edit with notepad
+- you can't sign in with your google account (safety purposes) , you can't use or spend any of your in-real-life money in it either , so you'll have to either grind for it or just give yourself 999,999,999 coins
 
-the original (non local) version is here: https://roadsterdash.com/
+- i will not provide any help towards you cheating to get on the leaderboards, ONLY LOCALLY!
 
+- the original (non local) version is here: https://roadsterdash.com/
 
 # 🚗 Roadster Dash – Local Setup & Mod Menu
 
