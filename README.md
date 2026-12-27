@@ -1,7 +1,25 @@
 # Tesla Roadster Dash Local Browser Version (Replica)
 
-Source code:
-it's just HTML, JS And Bats , you just right-click and edit with notepad
+A small project that aims to bring Roadster Dash to your PC, letting you launch and play it locally through your browser instead of having to visit the original website.
+
+It comes with a few different ways to play, including the original version, a Local Account Only version, and a version with a Mod Menu for local testing and offline gameplay.
+
+The idea is pretty simple: give you a way to enjoy Roadster Dash on your own machine, have more control over your game, and mess around with things locally without affecting the actual online game.
+
+## 📂 About the source code & game files
+
+The original website was downloaded using HTTrack, which allowed me to save a local copy of the website and its accessible resources.
+
+This project uses those downloaded files as its foundation, with additional modifications made to support local gameplay, different game versions, and the Mod Menu.
+
+Just to be clear:
+- I did NOT create the original Roadster Dash game.
+- The original game files belong to their respective creators.
+- The modifications and local setup are part of this project.
+- Downloading the website does not mean I have access to the original developer's private development source code.
+
+you can still modify it as much as you want since it's mostly JavaScript and HTML and to run it i use Batch (.Bat)
+This is an independent local replica, not an official release.
 
 # Before starting:
 
