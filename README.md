@@ -3,7 +3,7 @@ a fanmade local replica copy of Roadster Dash (for modding and testing purposes)
 
 do NOT mistake me for the creator of Roadster Dash, i am not stealing their work , i simply am allowing you to play the game locally
 
-you can't sign in with your google account (safety purposes) , you can't use or spend any of your in-real-life money in it either , so you'll have to grind for it or just give yourself 999,999,999 coins
+you can't sign in with your google account (safety purposes) , you can't use or spend any of your in-real-life money in it either , so you'll have to either grind for it or just give yourself 999,999,999 coins
 
 i will not provide any help towards you cheating to get on the leaderboards, ONLY LOCALLY!
 
