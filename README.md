@@ -59,7 +59,7 @@ To stop the server, simply press `Ctrl + C` in the server window.
 
 ### 🔄 Seeing an older / Different game version (or build)?
 
-Press `Ctrl + F5` to force-refresh the browser and load the latest changes.
+Exit the currently running `run.bat` and run it again, then Press `Ctrl + F5` in your browser to force-refresh the browser and load the latest changes.
 
 ---
 
