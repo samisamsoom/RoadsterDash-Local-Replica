@@ -7,6 +7,8 @@ you can't sign in with your google account (safety purposes) , you can't use or 
 
 i will not provide any help towards you cheating to get on the leaderboards, ONLY LOCALLY!
 
+# Source code: it's just HTML, JS And Bats , you just right-click and edit with notepad
+
 the original (non local) version is here: https://roadsterdash.com/
 
 
