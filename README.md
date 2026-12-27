@@ -1,10 +1,9 @@
 # Tesla Roadster Dash Local Browser Version (Replica)
-a fanmade local replica copy of Roadster Dash (for modding and testing purposes)
 
 Source code:
 it's just HTML, JS And Bats , you just right-click and edit with notepad
 
-Before starting:
+# Before starting:
 
 - do NOT mistake me for the creator of Roadster Dash, i am not stealing their work , i simply am allowing you to play the game locally
 
