@@ -12,13 +12,14 @@ The original website was downloaded using HTTrack, which allowed me to save a lo
 
 This project uses those downloaded files as its foundation, with additional modifications made to support local gameplay, different game versions, and the Mod Menu.
 
+You can modify it as much as you want since it's mostly JavaScript and HTML, to run it i use Batch (.Bat)
+
 Just to be clear:
 - I did NOT create the original Roadster Dash game.
 - The original game files belong to their respective creators.
 - The modifications and local setup are part of this project.
 - Downloading the website does not mean I have access to the original developer's private development source code.
 
-you can still modify it as much as you want since it's mostly JavaScript and HTML and to run it i use Batch (.Bat)
 This is an independent local replica, not an official release.
 
 # Before starting:
