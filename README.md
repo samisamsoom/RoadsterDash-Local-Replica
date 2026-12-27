@@ -57,7 +57,7 @@ Press F8 to open the mod menu.
 
 To stop the server, simply press `Ctrl + C` in the server window.
 
-### 🔄 Seeing an older/ Different game version (or build)?
+### 🔄 Seeing an older / Different game version (or build)?
 
 Press `Ctrl + F5` to force-refresh the browser and load the latest changes.
 
